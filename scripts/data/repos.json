@@ -5,11 +5,11 @@
   "language": "Python",
   "stargazers_count": 2,
   "forks_count": 0,
-  "pushed_at": "2026-11-29T20:36:20Z",
+  "pushed_at": "2026-11-29T21:54:29Z",
   "created_at": "2026-04-01T13:14:50Z",
   "html_url": "https://github.com/gathddu/gathddu",
   "topics": [],
-  "size": 2
+  "size": 527
  },
  {
   "name": "yataiyoru",
@@ -85,7 +85,7 @@
  },
  {
   "name": "Sentinel",
-  "description": null,
+  "description": "Distributed, open-source Intrusion Detection System (NIDS & HIDS) built in Rust, Machine Learning and ClickHouse. Engineered for sub-100ms detection, 10 Gbps capture and native SIEM/Kubernetes integration.",
   "language": "Makefile",
   "stargazers_count": 2,
   "forks_count": 0,
@@ -109,7 +109,7 @@
  },
  {
   "name": "letterbash",
-  "description": null,
+  "description": "Python CLI for randomly picking a film from your Letterboxd CSV watchlist export, packaged with Nix and XDG-compliant paths.",
   "language": "Python",
   "stargazers_count": 1,
   "forks_count": 0,
@@ -372,32 +372,8 @@
   "size": 1
  },
  {
-  "name": "100-Days-of-Code",
-  "description": null,
-  "language": "Python",
-  "stargazers_count": 0,
-  "forks_count": 0,
-  "pushed_at": "2025-08-22T23:17:31Z",
-  "created_at": "2025-08-22T23:10:46Z",
-  "html_url": "https://github.com/gathddu/100-Days-of-Code",
-  "topics": [],
-  "size": 1
- },
- {
-  "name": "projetotcc",
-  "description": null,
-  "language": "Python",
-  "stargazers_count": 0,
-  "forks_count": 0,
-  "pushed_at": "2025-05-19T03:23:47Z",
-  "created_at": "2025-05-19T03:22:56Z",
-  "html_url": "https://github.com/gathddu/projetotcc",
-  "topics": [],
-  "size": 6
- },
- {
   "name": "Santa-Slayer-Blood-Moon",
-  "description": null,
+  "description": "2D pixel-art action game built with Pygame where Santa swaps between melee weapons and magic to defeat Krampus.",
   "language": "Python",
   "stargazers_count": 1,
   "forks_count": 0,
@@ -409,7 +385,7 @@
  },
  {
   "name": "the-snake-game",
-  "description": null,
+  "description": "The Snake Game in Python (turtle & tkinter) with a menu UI and high-score tracking.",
   "language": null,
   "stargazers_count": 0,
   "forks_count": 0,
