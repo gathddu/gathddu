@@ -123,20 +123,5 @@
   "type": "CreateEvent",
   "repo": "snapper",
   "created_at": "2026-10-30T22:49:05Z"
- },
- {
-  "type": "WatchEvent",
-  "repo": ".dotfiles-ishell",
-  "created_at": "2026-10-31T00:33:50Z"
- },
- {
-  "type": "PullRequestEvent",
-  "repo": "snapper",
-  "created_at": "2026-10-30T22:57:58Z"
- },
- {
-  "type": "ForkEvent",
-  "repo": "snapper",
-  "created_at": "2026-10-30T20:05:19Z"
  }
 ]
