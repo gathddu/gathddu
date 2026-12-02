@@ -124,10 +124,5 @@
   "type": "WatchEvent",
   "repo": "Plone",
   "created_at": "2026-11-05T19:40:06Z"
- },
- {
-  "type": "CreateEvent",
-  "repo": "snapper",
-  "created_at": "2026-10-30T22:49:05Z"
  }
 ]
