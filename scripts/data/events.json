@@ -143,22 +143,5 @@
   "type": "WatchEvent",
   "repo": "GitHub-Achievements",
   "created_at": "2026-11-08T18:05:52Z"
- },
- {
-  "type": "PushEvent",
-  "repo": ".github",
-  "created_at": "2026-11-07T22:01:43Z",
-  "messages": []
- },
- {
-  "type": "PushEvent",
-  "repo": "Pitaco",
-  "created_at": "2026-11-07T20:46:50Z",
-  "messages": []
- },
- {
-  "type": "CreateEvent",
-  "repo": "Pitaco",
-  "created_at": "2026-11-07T14:26:24Z"
  }
 ]
