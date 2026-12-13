@@ -1,5 +1,10 @@
 [
  {
+  "type": "CreateEvent",
+  "repo": "premiacao-resenha",
+  "created_at": "2026-12-12T06:34:40Z"
+ },
+ {
   "type": "IssuesEvent",
   "repo": "marmota",
   "created_at": "2026-12-12T06:54:48Z"
