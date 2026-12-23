@@ -1,5 +1,25 @@
 [
  {
+  "type": "PullRequestEvent",
+  "repo": "Blueprint",
+  "created_at": "2026-12-23T21:39:13Z"
+ },
+ {
+  "type": "WatchEvent",
+  "repo": "goose",
+  "created_at": "2026-12-23T20:07:38Z"
+ },
+ {
+  "type": "WatchEvent",
+  "repo": "open-design",
+  "created_at": "2026-12-23T20:07:36Z"
+ },
+ {
+  "type": "WatchEvent",
+  "repo": "opencode",
+  "created_at": "2026-12-23T20:06:57Z"
+ },
+ {
   "type": "ForkEvent",
   "repo": "Blueprint",
   "created_at": "2026-12-23T17:38:19Z"
