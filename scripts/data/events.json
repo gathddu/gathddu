@@ -1,5 +1,10 @@
 [
  {
+  "type": "IssuesEvent",
+  "repo": "Blueprint",
+  "created_at": "2026-12-24T02:35:35Z"
+ },
+ {
   "type": "PullRequestEvent",
   "repo": "Blueprint",
   "created_at": "2026-12-23T21:39:13Z"
